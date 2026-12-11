@@ -14,3 +14,4 @@ All notable changes to this repo. Format: [Keep a Changelog](https://keepachange
 ### Changed
 - `./test.sh`: rewritten to the workspace standard with 14 named steps, `--list`, `<step>`, `--ci`, `--no-browser`, `NO_COLOR` and a summary table. New steps cover the vendored files, imports, the page, privacy, the telemetry server end to end, `run.sh` against stub ssh, and a WebKit render of the live path. Each step runs with errexit on (decision #3).
 - README: lists the demos and the commands.
+- `test.sh` runs on the verbose runner (dotfiles D111): preamble, [n/N] steps, last output lines, state emoji; `-v` streams (default under CI), `-q`, `--list`, `<step>`, `NO_EMOJI=1`.
